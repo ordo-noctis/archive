@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+Sitemap: https://ordo-noctis.github.io/archive/sitemap.xml

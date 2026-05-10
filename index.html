@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The Order of Nyx — public counter-disinformation research archive. Real identities, open participation, public methodology. Documenting echo-chamber dynamics and propaganda anatomy across the Facebook ecosystem.">
+<meta name="author" content="Order of Nyx · Council of the Night">
+<meta name="robots" content="index, follow">
+
+<title>ORDER OF NYX // CIVIC BOT-SPY PUBLIC ARCHIVE</title>
+
+<!-- ══ OPEN GRAPH — Facebook, LinkedIn, WhatsApp ══ -->
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ordo-noctis.github.io/archive/">
+<meta property="og:site_name" content="Order of Nyx — Public Archive">
+<meta property="og:title" content="Order of Nyx — Civic Bot-Spy Public Archive">
+<meta property="og:description" content="Counter-disinformation research under the veil of night. Real identities, open participation, public methodology. Sub velum noctis, veritas lucet.">
+<meta property="og:image" content="https://ordo-noctis.github.io/archive/preview.png">
+<meta property="og:image:secure_url" content="https://ordo-noctis.github.io/archive/preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Order of Nyx — Civic Bot-Spy Public Archive. Deep indigo and gold editorial design with the Nyx sigil.">
+<meta property="og:locale" content="en_US">
+
+<!-- ══ TWITTER / X CARD ══ -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://ordo-noctis.github.io/archive/">
+<meta name="twitter:title" content="Order of Nyx — Public Archive">
+<meta name="twitter:description" content="Counter-disinformation research under the veil of night. Real identities, open participation, public methodology.">
+<meta name="twitter:image" content="https://ordo-noctis.github.io/archive/preview.png">
+<meta name="twitter:image:alt" content="Order of Nyx — Civic Bot-Spy Public Archive">
+
+<!-- ══ CANONICAL ══ -->
+<link rel="canonical" href="https://ordo-noctis.github.io/archive/">
+
+<!-- ══ THEME / BROWSER UI ══ -->
+<meta name="theme-color" content="#04020d">
+<meta name="color-scheme" content="dark">
+
+<!-- ══ INLINE FAVICON (SVG, no extra HTTP request) — Nyx sigil mark ══ -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2304020d'/%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%23c9a84c' stroke-width='1'/%3E%3Cpath d='M16 6 C10 6 6 11 6 16 C6 21 10 26 16 26 C12 23 10 20 10 16 C10 12 12 9 16 6Z' fill='%23c9a84c' opacity='0.7'/%3E%3C/svg%3E">
+<link rel="alternate icon" type="image/x-icon" href="/archive/favicon.ico">
+
+<!-- ══ FONT PRECONNECT (perf) ══ -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<!-- ══ JSON-LD STRUCTURED DATA ══ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Order of Nyx — Civic Bot-Spy Public Archive",
+  "description": "Public counter-disinformation research archive operating under real identities, with open participation, public methodology, and aggregate-only findings. Documenting echo-chamber dynamics, propaganda anatomy, and influence operations across the Facebook ecosystem.",
+  "image": "https://ordo-noctis.github.io/archive/preview.png",
+  "datePublished": "2026-05-09",
+  "dateModified": "2026-05-09",
+  "author": {
+    "@type": "Organization",
+    "name": "Order of Nyx — Council of the Night"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Ordo Noctis Primordialis"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ordo-noctis.github.io/archive/"
+  },
+  "inLanguage": "en-US",
+  "keywords": "counter-disinformation, OSINT, propaganda analysis, echo chambers, civic research, media literacy, digital ethnography, cognitive security"
+}
+</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Cinzel+Decorative:wght@400;700&family=Share+Tech+Mono&family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap');
+
+:root {
+  --void: #04020d;
+  --deep: #07041a;
+  --panel: #0a0720;
+  --border: #1a1240;
+  --border-gold: #2a1f5a;
+  --silver: #c8c0e8;
+  --silver-dim: #7a6fa0;
+  --silver-ghost: rgba(200,192,232,0.05);
+  --gold: #c9a84c;
+  --gold-dim: #7a6030;
+  --gold-ghost: rgba(201,168,76,0.06);
+  --violet: #6b3fa0;
+  --violet-bright: #9b6fd0;
+  --red-alert: #c0304a;
+  --amber: #d4900a;
+  --text: #d0c8f0;
+  --text-dim: #6a6090;
+  --white: #ede8ff;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--void);
+  color: var(--text);
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 16px;
+  line-height: 1.7;
+  min-height: 100vh;
+  overflow-x: hidden;
+  cursor: default;
+}
+
+/* ── STAR FIELD ── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    radial-gradient(1px 1px at 10% 15%, rgba(200,192,232,0.4) 0%, transparent 100%),
+    radial-gradient(1px 1px at 25% 60%, rgba(200,192,232,0.3) 0%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 40% 30%, rgba(201,168,76,0.35) 0%, transparent 100%),
+    radial-gradient(1px 1px at 55% 80%, rgba(200,192,232,0.25) 0%, transparent 100%),
+    radial-gradient(1px 1px at 70% 20%, rgba(200,192,232,0.4) 0%, transparent 100%),
+    radial-gradient(1.5px 1.5px at 80% 55%, rgba(201,168,76,0.3) 0%, transparent 100%),
+    radial-gradient(1px 1px at 90% 40%, rgba(200,192,232,0.35) 0%, transparent 100%),
+    radial-gradient(1px 1px at 15% 85%, rgba(200,192,232,0.2) 0%, transparent 100%),
+    radial-gradient(1px 1px at 60% 10%, rgba(200,192,232,0.4) 0%, transparent 100%),
+    radial-gradient(1px 1px at 33% 45%, rgba(200,192,232,0.2) 0%, transparent 100%),
+    radial-gradient(1px 1px at 85% 75%, rgba(200,192,232,0.3) 0%, transparent 100%),
+    radial-gradient(1px 1px at 47% 92%, rgba(201,168,76,0.25) 0%, transparent 100%);
+  pointer-events: none;
+  z-index: 0;
+  animation: starDrift 120s linear infinite;
+}
+
+@keyframes starDrift {
+  from { transform: translateY(0); }
+  to { transform: translateY(-20px); }
+}
+
+/* Vignette */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(ellipse at center, transparent 40%, rgba(4,2,13,0.85) 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 28px 100px;
+  position: relative;
+  z-index: 2;
+}
+
+/* ── HEADER ── */
+.header {
+  text-align: center;
+  padding: 70px 0 50px;
+  position: relative;
+}
+
+.seal {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 24px;
+  position: relative;
+  animation: sealFloat 6s ease-in-out infinite;
+}
+
+@keyframes sealFloat {
+  0%,100% { transform: translateY(0); filter: drop-shadow(0 0 12px rgba(201,168,76,0.4)); }
+  50% { transform: translateY(-6px); filter: drop-shadow(0 0 24px rgba(201,168,76,0.7)); }
+}
+
+.seal svg { width: 100%; height: 100%; }
+
+.org-eyebrow {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.35em;
+  color: var(--gold-dim);
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.org-name {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: clamp(28px, 5.5vw, 54px);
+  font-weight: 700;
+  color: var(--gold);
+  text-shadow:
+    0 0 20px rgba(201,168,76,0.5),
+    0 0 60px rgba(201,168,76,0.2),
+    0 2px 4px rgba(0,0,0,0.8);
+  letter-spacing: 0.06em;
+  line-height: 1.1;
+}
+
+.archive-title {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(13px, 2vw, 17px);
+  font-weight: 400;
+  color: var(--silver-dim);
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  margin-top: 10px;
+}
+
+.council-tag {
+  display: inline-block;
+  margin-top: 20px;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  color: var(--violet-bright);
+  border: 1px solid rgba(107,63,160,0.4);
+  padding: 5px 18px;
+  text-transform: uppercase;
+}
+
+.header-rule {
+  margin: 30px auto 0;
+  width: 60%;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--gold-dim), transparent);
+}
+
+/* ── TICKER ── */
+.ticker-wrap {
+  overflow: hidden;
+  border-top: 1px solid var(--border-gold);
+  border-bottom: 1px solid var(--border-gold);
+  padding: 7px 0;
+  margin-bottom: 48px;
+  background: var(--gold-ghost);
+}
+.ticker {
+  display: inline-block;
+  white-space: nowrap;
+  animation: ticker 45s linear infinite;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 10px;
+  color: var(--gold-dim);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+@keyframes ticker {
+  from { transform: translateX(100vw); }
+  to { transform: translateX(-100%); }
+}
+
+/* ── PANELS ── */
+.panel {
+  background: linear-gradient(135deg, var(--panel) 0%, rgba(7,4,26,0.9) 100%);
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--border-gold);
+  padding: 36px 36px 32px;
+  margin-bottom: 32px;
+  position: relative;
+  backdrop-filter: blur(2px);
+}
+
+.panel::before {
+  content: attr(data-label);
+  position: absolute;
+  top: -11px;
+  left: 20px;
+  background: var(--void);
+  padding: 0 10px;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 9px;
+  color: var(--gold);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+/* Decorative corner marks */
+.panel::after {
+  content: '✦';
+  position: absolute;
+  top: -14px;
+  right: 24px;
+  font-size: 12px;
+  color: var(--gold-dim);
+  background: var(--void);
+  padding: 0 6px;
+}
+
+.panel-title {
+  font-family: 'Cinzel', serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--gold);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.panel-title::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, var(--border-gold), transparent);
+}
+
+/* ── § 01 MISSION ── */
+.mission-text {
+  font-size: 15.5px;
+  line-height: 1.9;
+  color: var(--text);
+}
+
+.mission-text p + p { margin-top: 14px; }
+
+.mission-text strong {
+  color: var(--silver);
+  font-weight: 600;
+}
+
+.mission-text em {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.mission-quote {
+  margin: 22px 0;
+  padding: 16px 24px;
+  border-left: 3px solid var(--gold-dim);
+  background: var(--gold-ghost);
+  font-style: italic;
+  color: var(--silver-dim);
+  font-size: 15px;
+}
+
+/* ── § 02 EPISTEMIC METHODOLOGY ── */
+.method-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.method-step {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 0;
+  border-bottom: 1px solid var(--border);
+  padding: 18px 0;
+  align-items: start;
+}
+
+.method-step:last-child { border-bottom: none; }
+
+.step-num {
+  font-family: 'Cinzel', serif;
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--border-gold);
+  padding-top: 2px;
+  line-height: 1;
+}
+
+.step-body {}
+
+.step-title {
+  font-family: 'Cinzel', serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--silver);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.step-desc {
+  font-size: 14.5px;
+  color: var(--text-dim);
+  line-height: 1.75;
+}
+
+.step-desc strong { color: var(--silver); }
+.step-desc em { color: var(--gold); font-style: italic; }
+
+.method-rule {
+  margin-top: 24px;
+  padding: 14px 20px;
+  background: rgba(107,63,160,0.08);
+  border: 1px solid rgba(107,63,160,0.25);
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 11px;
+  color: var(--violet-bright);
+  letter-spacing: 0.12em;
+  line-height: 1.7;
+}
+
+/* ── § 03 THREAT TAXONOMY ── */
+.taxonomy-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 640px) { .taxonomy-grid { grid-template-columns: 1fr; } }
+
+.threat-card {
+  border: 1px solid var(--border);
+  padding: 18px 18px 16px;
+  background: var(--silver-ghost);
+  position: relative;
+  transition: border-color 0.2s;
+}
+
+.threat-card:hover {
+  border-color: var(--border-gold);
+  background: var(--gold-ghost);
+}
+
+.threat-tier {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.tier-i { color: var(--red-alert); }
+.tier-ii { color: var(--amber); }
+.tier-iii { color: var(--silver-dim); }
+.tier-iv { color: var(--text-dim); }
+
+.threat-name {
+  font-family: 'Cinzel', serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--silver);
+  margin-bottom: 8px;
+  letter-spacing: 0.05em;
+}
+
+.threat-desc {
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.65;
+}
+
+.threat-desc strong { color: var(--text); }
+
+.threat-markers {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.marker {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 9px;
+  padding: 2px 7px;
+  border-radius: 1px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: rgba(200,192,232,0.05);
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+}
+
+/* ── § 04 MONITORING TABLE ── */
+.monitor-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.monitor-table thead tr {
+  border-bottom: 1px solid var(--gold-dim);
+}
+
+.monitor-table th {
+  font-family: 'Cinzel', serif;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--gold-dim);
+  letter-spacing: 0.2em;
+  padding: 10px 14px;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.monitor-table td {
+  padding: 13px 14px;
+  border-bottom: 1px solid rgba(26,18,64,0.8);
+  vertical-align: top;
+}
+
+.monitor-table tr:hover td {
+  background: var(--silver-ghost);
+}
+
+.monitor-table .idx { color: var(--text-dim); font-family: 'Share Tech Mono', monospace; font-size: 11px; }
+.monitor-table .cat { color: var(--silver); font-family: 'EB Garamond', serif; font-weight: 600; }
+.monitor-table .notes { color: var(--text-dim); font-size: 13px; font-style: italic; }
+
+.badge {
+  display: inline-block;
+  padding: 3px 9px;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  border-radius: 1px;
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+.badge-active { background: rgba(0,200,80,0.08); color: #4ecb71; border: 1px solid rgba(0,200,80,0.25); }
+.badge-contested { background: rgba(212,144,10,0.1); color: var(--amber); border: 1px solid rgba(212,144,10,0.3); }
+.badge-deprio { background: rgba(192,48,74,0.08); color: var(--red-alert); border: 1px solid rgba(192,48,74,0.25); }
+.badge-pending { background: rgba(100,100,120,0.08); color: #504870; border: 1px solid #2a2045; }
+
+/* ── § 05 DATA ETHICS ── */
+.ethics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 600px) { .ethics-grid { grid-template-columns: 1fr; } }
+
+.ethics-item {
+  border: 1px solid var(--border);
+  padding: 20px;
+  background: var(--silver-ghost);
+  position: relative;
+}
+
+.ethics-item .ei-icon {
+  font-size: 18px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.ethics-item .ei-title {
+  font-family: 'Cinzel', serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--gold-dim);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.ethics-item p {
+  font-size: 13.5px;
+  color: var(--text-dim);
+  line-height: 1.7;
+}
+
+.ethics-item p strong { color: var(--silver); }
+
+/* ── § 06 DATA FORTRESS ── */
+.fortress-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.fortress-list li {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 14.5px;
+  color: var(--text-dim);
+  align-items: start;
+}
+
+.fortress-list li:last-child { border-bottom: none; }
+
+.fortress-list li .fl-icon {
+  color: var(--gold-dim);
+  font-size: 14px;
+  padding-top: 3px;
+  text-align: center;
+}
+
+.fortress-list li strong { color: var(--silver); }
+
+/* ── § 07 SCHEDULE ── */
+.schedule-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 600px) { .schedule-grid { grid-template-columns: 1fr; } }
+
+.schedule-item {
+  border: 1px dashed var(--border-gold);
+  padding: 18px;
+  background: var(--gold-ghost);
+}
+
+.schedule-item strong {
+  display: block;
+  font-family: 'Cinzel', serif;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--gold-dim);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.schedule-item p {
+  font-size: 13.5px;
+  color: var(--text-dim);
+  line-height: 1.65;
+}
+
+/* ── FOOTER ── */
+.footer {
+  text-align: center;
+  padding: 60px 0 30px;
+  border-top: 1px solid var(--border-gold);
+  margin-top: 48px;
+  position: relative;
+}
+
+.footer-seal {
+  font-family: 'Cinzel Decorative', serif;
+  font-size: clamp(22px, 4vw, 36px);
+  color: var(--gold);
+  text-shadow: 0 0 30px rgba(201,168,76,0.5);
+  letter-spacing: 0.08em;
+  animation: goldPulse 4s ease-in-out infinite;
+  margin-bottom: 8px;
+}
+
+@keyframes goldPulse {
+  0%,100% { text-shadow: 0 0 20px rgba(201,168,76,0.4); }
+  50% { text-shadow: 0 0 50px rgba(201,168,76,0.8), 0 0 100px rgba(201,168,76,0.2); }
+}
+
+.footer-sub {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 11px;
+  color: var(--text-dim);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-top: 10px;
+}
+
+.footer-latin {
+  font-family: 'EB Garamond', serif;
+  font-style: italic;
+  font-size: 14px;
+  color: var(--silver-dim);
+  margin-top: 16px;
+  opacity: 0.7;
+}
+
+.footer-close {
+  margin-top: 20px;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 10px;
+  color: var(--border-gold);
+  letter-spacing: 0.15em;
+}
+
+/* Blinking cursor */
+@keyframes blink { 50% { opacity: 0; } }
+.cursor { animation: blink 1.2s step-end infinite; color: var(--gold); }
+
+/* Divider rune */
+.rune-divider {
+  text-align: center;
+  color: var(--border-gold);
+  font-size: 18px;
+  letter-spacing: 0.5em;
+  margin: 8px 0 28px;
+  opacity: 0.6;
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="seal">
+      <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Outer ring -->
+        <circle cx="50" cy="50" r="46" stroke="#2a1f5a" stroke-width="1.5"/>
+        <circle cx="50" cy="50" r="42" stroke="#c9a84c" stroke-width="0.5" stroke-dasharray="3 4"/>
+        <!-- Moon crescent -->
+        <path d="M50 18 C34 18 22 32 22 50 C22 68 34 82 50 82 C38 72 32 62 32 50 C32 38 38 28 50 18Z" fill="#c9a84c" opacity="0.15"/>
+        <path d="M50 18 C34 18 22 32 22 50 C22 68 34 82 50 82 C38 72 32 62 32 50 C32 38 38 28 50 18Z" stroke="#c9a84c" stroke-width="1"/>
+        <!-- Stars -->
+        <circle cx="68" cy="28" r="1.5" fill="#c9a84c" opacity="0.8"/>
+        <circle cx="75" cy="50" r="1" fill="#c9a84c" opacity="0.6"/>
+        <circle cx="66" cy="70" r="1.5" fill="#c9a84c" opacity="0.7"/>
+        <circle cx="50" cy="78" r="1" fill="#c9a84c" opacity="0.5"/>
+        <!-- Center star of Nyx -->
+        <polygon points="50,36 52,45 61,45 54,51 56,60 50,54 44,60 46,51 39,45 48,45" fill="#c9a84c" opacity="0.6"/>
+        <!-- Inner ring -->
+        <circle cx="50" cy="50" r="14" stroke="#2a1f5a" stroke-width="1"/>
+        <!-- NYX glyph -->
+        <text x="50" y="53" text-anchor="middle" font-family="serif" font-size="9" fill="#c9a84c" opacity="0.9" letter-spacing="1">NYX</text>
+      </svg>
+    </div>
+
+    <div class="org-eyebrow">Ordo Noctis Primordialis &nbsp;·&nbsp; Est. Sub Velum Noctis</div>
+    <div class="org-name">Order of Nyx</div>
+    <div class="archive-title">Civic Bot-Spy &nbsp;·&nbsp; Public Archive &nbsp;·&nbsp; v2.2<span class="cursor">█</span></div>
+    <div class="council-tag">⬡ Serving the Council of the Night ⬡</div>
+    <div class="header-rule"></div>
+  </div>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap">
+    <span class="ticker">
+      ✦ OBSERVATION ACTIVE &nbsp;✦&nbsp; REAL IDENTITIES ONLY &nbsp;✦&nbsp; NO COVERT ACCOUNTS &nbsp;✦&nbsp; ALL DATA ANONYMISED &nbsp;✦&nbsp; EPISTEMIC DISCIPLINE ENFORCED &nbsp;✦&nbsp; DATA FORTRESS PROTOCOL SOVEREIGN &nbsp;✦&nbsp; NO INDIVIDUAL TARGETING &nbsp;✦&nbsp; OPEN PARTICIPATION ONLY &nbsp;✦&nbsp; PUBLIC INTEREST MANDATE &nbsp;✦&nbsp; COUNTER-DISINFO RESEARCH &nbsp;✦&nbsp; ECHO CHAMBER CARTOGRAPHY &nbsp;✦&nbsp; PROPAGANDA ANATOMY ANALYSIS &nbsp;✦&nbsp; SUB VELUM NOCTIS — UNDER THE VEIL OF NIGHT &nbsp;✦&nbsp; BEEP-BOOP &nbsp;✦&nbsp;
+    </span>
+  </div>
+
+  <!-- § 00 METHODOLOGY DISCLOSURE -->
+  <div class="panel" data-label="§ 00 — Operating Disclosure">
+    <div class="panel-title">Methodology &amp; Conduct Disclosure</div>
+    <div class="mission-text">
+      <p>
+        Before any observational claim is made in this archive, the Order of Nyx commits — publicly and irrevocably — to the following operating standards. Every reader should know precisely what we do, what we will not do, and how we hold ourselves to account.
+      </p>
+
+      <p>
+        <strong>I. Real Identity Participation.</strong> All Order members participate in observed online communities <em>under their own real, verifiable identities</em>. No fabricated accounts. No pseudonyms deployed for access. No impersonation. No coordinated inauthentic behaviour of the kind we ourselves classify as Tier I threat in § 03.
+      </p>
+
+      <p>
+        <strong>II. Open Membership, Standard Terms.</strong> Where the Order participates in a community, that participation occurs under the same terms of service, admission criteria, and conduct expectations as any other member. We are present because we were admitted. We leave when we are asked to leave or removed.
+      </p>
+
+      <p>
+        <strong>III. No Private Data on Identifiable Individuals.</strong> No personal information about identifiable members of observed communities is recorded, retained, or published. Analysis operates exclusively at the level of <em>aggregate narrative patterns, propaganda typologies, and rhetorical mechanics</em> — never at the level of named persons. The dangerous-perpetrator exception in § 05 is narrow, ratified, and proportionality-reviewed.
+      </p>
+
+      <p>
+        <strong>IV. No Manipulation, No Recruitment, No Interference.</strong> The Order observes; it does not act upon observed communities. We do not introduce content, steer conversations, recruit members, manipulate outcomes, or otherwise interfere with the internal life of any community in which we participate. This is not a soft preference; it is a foundational ethical line.
+      </p>
+
+      <p>
+        <strong>V. Public Methodology, Public Findings.</strong> Our methodology (§ 02) and threat taxonomy (§ 03) are public. Our findings are aggregated, anonymised, confidence-scored, and released to the public under Council of the Night ratification (§ 07). The archive itself is the accountability mechanism.
+      </p>
+
+      <div class="mission-quote">
+        "We watch what is already shown. We say what we have witnessed. We do not become what we observe."
+      </div>
+    </div>
+  </div>
+
+  <div class="rune-divider">✦ ✧ ✦</div>
+
+  <!-- § 01 IDENTITY & MISSION -->
+  <div class="panel" data-label="§ 01 — Identity & Mandate">
+    <div class="panel-title">The Order of Nyx — Mission Statement</div>
+    <div class="mission-text">
+      <p>
+        The <strong>Order of Nyx</strong> is a civic counter-disinfo research operation constituted as a direct intervention by devotees of <em>Nyx</em> — primordial goddess of Night, mother of Aether and Hemera, source of sleep, dreams, and the hidden truths that dwell beyond the threshold of daylight perception. We operate under her mandate: to <strong>see clearly in the dark</strong> that others cannot or will not enter.
+      </p>
+
+      <div class="mission-quote">
+        "From chaos came Nyx; from Nyx came the light of knowledge. We are her instruments — observers of the unseen, cartographers of shadow."
+      </div>
+
+      <p>
+        Our operational purpose is the <strong>active documentation and rigorous study of online interactions</strong> across the ideological spectrum — with the aim of strengthening <strong>countermeasure rhetorics</strong>, deepening public epistemic resilience, and mapping psychological response patterns to diverse propaganda stimuli.
+      </p>
+
+      <p>
+        We do not manipulate. We do not recruit. We do not interfere with the internal dynamics of any observed community. We <strong>observe, classify, analyse, and illuminate</strong> — equipping researchers, civic actors, and the public at large with the tools to recognise, resist, and contextualise coordinated influence operations, foreign adversarial narratives, and platform-native disinformation architectures.
+      </p>
+
+      <p>
+        All findings are reported to and ratified by the <strong>Council of the Night</strong> — the Order's governing body — before any public or semi-public dissemination.
+      </p>
+    </div>
+  </div>
+
+  <div class="rune-divider">✦ ✧ ✦</div>
+
+  <!-- § 02 EPISTEMIC METHODOLOGY -->
+  <div class="panel" data-label="§ 02 — Epistemic Protocol">
+    <div class="panel-title">Strict Epistemic Methodology</div>
+
+    <div class="method-steps">
+
+      <div class="method-step">
+        <div class="step-num">I.</div>
+        <div class="step-body">
+          <div class="step-title">Suspension of Prior Judgment (Epoché)</div>
+          <div class="step-desc">Upon encountering any discussion, viral content, or influence artefact, observers immediately invoke <em>epoché</em> — the deliberate bracketing of personal belief, ideological sympathy, or emotional reaction. <strong>No interpretation precedes full documentation.</strong> The phenomenon is recorded in its raw form before any analytical layer is applied. This is non-negotiable.</div>
+        </div>
+      </div>
+
+      <div class="method-step">
+        <div class="step-num">II.</div>
+        <div class="step-body">
+          <div class="step-title">Source & Provenance Verification</div>
+          <div class="step-desc">All content is subjected to rigorous provenance tracing before classification. Origin platform, publication timestamp, account age and behaviour history, cross-platform amplification patterns, and known network affiliations are logged. <strong>Viral velocity is treated as a data point, not a credibility signal.</strong> Popularity is epistemically neutral until contextualised.</div>
+        </div>
+      </div>
+
+      <div class="method-step">
+        <div class="step-num">III.</div>
+        <div class="step-body">
+          <div class="step-title">Falsifiability & Counter-Hypothesis Testing</div>
+          <div class="step-desc">Every preliminary classification must generate at least <strong>one falsifiable counter-hypothesis</strong> that is actively tested before the classification is confirmed. Observers are required to argue the strongest version of the opposing interpretation — a formal <em>steelman</em> — before conclusions are ratified. Confirmation bias is treated as an operational threat equivalent to adversarial interference.</div>
+        </div>
+      </div>
+
+      <div class="method-step">
+        <div class="step-num">IV.</div>
+        <div class="step-body">
+          <div class="step-title">Contextual & Intertextual Cross-Reference</div>
+          <div class="step-desc">No artefact is analysed in isolation. Content is mapped against <strong>existing threat taxonomy classifications</strong>, historical precedent from open-source intelligence literature, concurrent narratives across monitored networks, and known adversarial playbook typologies. Meaning is relational — context collapse is an analytical failure mode.</div>
+        </div>
+      </div>
+
+      <div class="method-step">
+        <div class="step-num">V.</div>
+        <div class="step-body">
+          <div class="step-title">Graduated Confidence Scoring</div>
+          <div class="step-desc">All findings are assigned a <strong>graduated confidence level</strong>: Confirmed / High Confidence / Medium Confidence / Speculative / Unclassified. Speculative findings may not be shared beyond internal channels without explicit Council of the Night ratification. <strong>Epistemic humility is structural, not optional.</strong> Overstatement of certainty is logged as a methodological violation.</div>
+        </div>
+      </div>
+
+      <div class="method-step">
+        <div class="step-num">VI.</div>
+        <div class="step-body">
+          <div class="step-title">Affect Quarantine Protocol</div>
+          <div class="step-desc">When content is designed to provoke strong emotional response — outrage, fear, ecstasy, moral panic — observers implement an <em>affect quarantine</em>: a mandatory <strong>minimum 24-hour hold</strong> before submitting analytical reports. Emotionally resonant material is the highest-risk vector for observer bias contamination. The Night is patient. So are we.</div>
+        </div>
+      </div>
+
+      <div class="method-step">
+        <div class="step-num">VII.</div>
+        <div class="step-body">
+          <div class="step-title">Peer Review & Iterative Ratification</div>
+          <div class="step-desc">No finding exits the internal analytical pipeline without review by a minimum of <strong>two independent observers</strong> who were not involved in the initial documentation. Disputes trigger escalation to the Council of the Night for final adjudication. All revisions are versioned and archived. The archive is a living document; intellectual honesty supersedes institutional reputation.</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="method-rule">
+      ⬡ CARDINAL RULE: Interesting content is the highest-risk content. The more compelling the narrative, the more rigorous the protocol. Virality is a red flag, not a green light. ⬡
+    </div>
+  </div>
+
+  <div class="rune-divider">✦ ✧ ✦</div>
+
+  <!-- § 03 THREAT TAXONOMY -->
+  <div class="panel" data-label="§ 03 — Threat Taxonomy">
+    <div class="panel-title">Academic Threat Classification Framework</div>
+
+    <p style="font-size:13.5px;color:var(--text-dim);margin-bottom:22px;font-style:italic;">
+      Classification follows an adapted typology drawing from established OSINT, cognitive security, and political communications literature (cf. Wardle & Derakhshan's information disorder framework; Pomerantsev's influence operations taxonomy; NATO StratCom threat typologies). Tiers are assigned by assessed harm potential and operational sophistication.
+    </p>
+
+    <div class="taxonomy-grid">
+
+      <div class="threat-card">
+        <div class="threat-tier tier-i">◈ TIER I — CRITICAL</div>
+        <div class="threat-name">Coordinated Inauthentic Behaviour (CIB)</div>
+        <div class="threat-desc">Organised, platform-violating networks of fake or manipulated accounts acting in concert to artificially amplify narratives, manufacture consensus, or suppress authentic discourse. Typically state-sponsored or well-resourced non-state actors. <strong>Immediate escalation to Council required.</strong></div>
+        <div class="threat-markers"><span class="marker">foreign actor</span><span class="marker">network ops</span><span class="marker">fabricated identity</span></div>
+      </div>
+
+      <div class="threat-card">
+        <div class="threat-tier tier-i">◈ TIER I — CRITICAL</div>
+        <div class="threat-name">Malign Foreign Influence Operations</div>
+        <div class="threat-desc">Adversarial state or proxy operations targeting Canadian and American civic infrastructure, electoral systems, institutional trust, or social cohesion. Includes narrative seeding, wedge amplification, and elite capture strategies. Distinguished from organic domestic extremism by coordination signature and exogenous origin.</div>
+        <div class="threat-markers"><span class="marker">geopolitical</span><span class="marker">infrastructure</span><span class="marker">narrative seeding</span></div>
+      </div>
+
+      <div class="threat-card">
+        <div class="threat-tier tier-ii">◆ TIER II — HIGH</div>
+        <div class="threat-name">Radicalisation Pipeline Architecture</div>
+        <div class="threat-desc">Sequential content ecosystems designed to progressively normalise extreme positions through graduated exposure — often deploying irony, humour, and in-group identity formation as onboarding mechanisms. <strong>Meme culture is the primary delivery vector.</strong> Pipelines exploit platform recommendation algorithms.</div>
+        <div class="threat-markers"><span class="marker">algorithmic</span><span class="marker">irony-cloaked</span><span class="marker">community capture</span></div>
+      </div>
+
+      <div class="threat-card">
+        <div class="threat-tier tier-ii">◆ TIER II — HIGH</div>
+        <div class="threat-name">Epistemic Corruption & Sensemaking Sabotage</div>
+        <div class="threat-desc">Operations targeting not specific beliefs but the <em>capacity to form reliable beliefs</em> — flooding information environments with contradictory narratives, manufactured uncertainty, and firehose-of-falsehood tactics that overwhelm critical evaluation. Goal: induced epistemic paralysis and withdrawal from civic participation.</div>
+        <div class="threat-markers"><span class="marker">firehose</span><span class="marker">uncertainty manufacture</span><span class="marker">trust erosion</span></div>
+      </div>
+
+      <div class="threat-card">
+        <div class="threat-tier tier-ii">◆ TIER II — HIGH</div>
+        <div class="threat-name">Affective Polarisation Amplification</div>
+        <div class="threat-desc">Content and network dynamics designed to deepen emotional hostility between social groups — prioritising tribal identity over issue-based disagreement. Distinguished from organic ideological divergence by its <strong>asymmetric amplification signature</strong> and emotional extremity relative to the precipitating issue.</div>
+        <div class="threat-markers"><span class="marker">emotional targeting</span><span class="marker">outgroup dehumanisation</span><span class="marker">social sorting</span></div>
+      </div>
+
+      <div class="threat-card">
+        <div class="threat-tier tier-iii">◇ TIER III — MODERATE</div>
+        <div class="threat-name">Organic Extremism & Echo Chamber Entrenchment</div>
+        <div class="threat-desc">Domestically originating ideological communities exhibiting closed information ecosystems, unfalsifiable belief structures, and progressive detachment from shared epistemic commons. Distinct from Tier I/II by absence of external coordination, though may be subject to adversarial exploitation (Tier I overlap possible).</div>
+        <div class="threat-markers"><span class="marker">domestic origin</span><span class="marker">echo chamber</span><span class="marker">belief entrenchment</span></div>
+      </div>
+
+      <div class="threat-card">
+        <div class="threat-tier tier-iii">◇ TIER III — MODERATE</div>
+        <div class="threat-name">Criminal Infrastructure Masquerading as Community</div>
+        <div class="threat-desc">Groups using social community formats as cover for data harvesting, financial scams, phishing operations, and illegal commerce. Relevant to mission for their role in <strong>normalising platform manipulation</strong> and their intersection with foreign adversarial data collection operations.</div>
+        <div class="threat-markers"><span class="marker">phishing</span><span class="marker">data harvest</span><span class="marker">platform abuse</span></div>
+      </div>
+
+      <div class="threat-card">
+        <div class="threat-tier tier-iv">◌ TIER IV — MONITOR</div>
+        <div class="threat-name">Passive Epistemic Complicity & Strategic Silence</div>
+        <div class="threat-desc">Communities characterised by studied neutrality or false-equivalence framing in conditions of active information warfare. Monitored for their function as <em>friction-reduction vectors</em> — spaces where influence operations can propagate with reduced critical resistance. Not a direct threat; a structural vulnerability.</div>
+        <div class="threat-markers"><span class="marker">false balance</span><span class="marker">apathy vector</span><span class="marker">under review</span></div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="rune-divider">✦ ✧ ✦</div>
+
+  <!-- § 04 MONITORING TABLE -->
+  <div class="panel" data-label="§ 04 — Field Observation">
+    <div class="panel-title">Echo Chamber Observation Log — Facebook Ecosystem</div>
+    <p style="font-size:13.5px;color:var(--text-dim);margin-bottom:22px;font-style:italic;">
+      Communities in which Order members hold open membership status, observed under the conduct standards in § 00. All entries describe the type of discourse documented and the nature of the rhetorical patterns under analysis — never the individuals participating.
+    </p>
+    <table class="monitor-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Discourse Category</th>
+          <th>Status</th>
+          <th>Field Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="idx">01</td>
+          <td class="cat">Left-Accelerationist &amp; Extremist Networks</td>
+          <td><span class="badge badge-active">✦ ACTIVE</span></td>
+          <td class="notes">Open participation by Order members. Narrative drift and radicalisation rhetoric documented at aggregate level.</td>
+        </tr>
+        <tr>
+          <td class="idx">02</td>
+          <td class="cat">Communist / Socialist Organizing Spaces</td>
+          <td><span class="badge badge-active">✦ ACTIVE</span></td>
+          <td class="notes">Ongoing observation. Cross-referencing public posts for foreign amplification signatures and rhetorical fracture patterns under external pressure.</td>
+        </tr>
+        <tr>
+          <td class="idx">03</td>
+          <td class="cat">Far-Right / Ultranationalist / Fascist Networks</td>
+          <td><span class="badge badge-active">✦ ACTIVE</span></td>
+          <td class="notes">Ongoing observation. Cross-reference with documented adversarial narrative playbooks. Pipeline architecture observable through public meme circulation.</td>
+        </tr>
+        <tr>
+          <td class="idx">04</td>
+          <td class="cat">Anti-Fascist Organizing Circles</td>
+          <td><span class="badge badge-contested">⚠ ACTIVE / MEMBERSHIP DISPUTED</span></td>
+          <td class="notes">Membership repeatedly contested by group moderators. Order members continue participation in adjacent circles where access remains open. Group resistance to outside observation is itself a documented dynamic under methodological review.</td>
+        </tr>
+        <tr>
+          <td class="idx">05</td>
+          <td class="cat">Academic &amp; Diverse Spiritual Communities</td>
+          <td><span class="badge badge-active">✦ ACTIVE</span></td>
+          <td class="notes">Open participation. Cross-spectrum cultural mapping at aggregate level — rhetorical patterns, soft-influence narratives, framing conventions under analysis.</td>
+        </tr>
+        <tr>
+          <td class="idx">06</td>
+          <td class="cat">Centrist &amp; False-Balance Spaces</td>
+          <td><span class="badge badge-deprio">↓ DEPRIORITISED</span></td>
+          <td class="notes">Low direct-disinfo signal observed in public discourse. Patterns of false-equivalence framing under methodological review for possible Tier IV classification.</td>
+        </tr>
+        <tr>
+          <td class="idx">07</td>
+          <td class="cat">Covert Propaganda Disguised as Meme Culture</td>
+          <td><span class="badge badge-active">✦ ACTIVE</span></td>
+          <td class="notes">High-priority observation category. Irony-cloaked content documented as a primary radicalisation pipeline priming mechanism.</td>
+        </tr>
+        <tr>
+          <td class="idx">08</td>
+          <td class="cat">Pornographic / Façade Groups (phishing, scams, illegal sales)</td>
+          <td><span class="badge badge-active">✦ ACTIVE</span></td>
+          <td class="notes">Criminal infrastructure documentation. Overlap with data-harvesting and foreign adversarial collection patterns flagged for cross-reference.</td>
+        </tr>
+        <tr>
+          <td class="idx">09</td>
+          <td class="cat">Foreign Adversarial Networks Targeting CA / US</td>
+          <td><span class="badge badge-active">✦ ACTIVE</span></td>
+          <td class="notes">Highest documentation priority. CIB pattern cross-reference with open-source threat intelligence ongoing.</td>
+        </tr>
+        <tr>
+          <td class="idx">—</td>
+          <td class="cat">Further Categories TBD</td>
+          <td><span class="badge badge-pending">◌ PENDING</span></td>
+          <td class="notes">Subject to scope expansion and iteration signals from foundational pillars and the Council of the Night.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="rune-divider">✦ ✧ ✦</div>
+
+  <!-- § 05 DATA ETHICS -->
+  <div class="panel" data-label="§ 05 — Ethics Protocol">
+    <div class="panel-title">Data Ethics &amp; Privacy Framework</div>
+    <div class="ethics-grid">
+      <div class="ethics-item">
+        <span class="ei-icon">⬡</span>
+        <div class="ei-title">Full Anonymisation</div>
+        <p>All individual-level data is <strong>fully anonymised</strong> prior to ingestion into any AI model or analytical pipeline. No personal identifiers are retained at the modelling or archival stage under any standard operating condition.</p>
+      </div>
+      <div class="ethics-item">
+        <span class="ei-icon">⚠</span>
+        <div class="ei-title">Dangerous Perpetrator Exception</div>
+        <p>Identity data is preserved <strong>only where a subject presents credible, verified risk</strong> of coordinated harm, targeted harassment, or verifiable adversarial agency. Exception invocation requires Council of the Night ratification and is subject to ongoing proportionality review.</p>
+      </div>
+      <div class="ethics-item">
+        <span class="ei-icon">⏱</span>
+        <div class="ei-title">Minimal Retention Window</div>
+        <p>Raw interaction data is held for <strong>no longer than operationally necessary</strong> — typically same-day. Absolute hard ceiling: <strong>seven (7) open business days</strong>. No archiving of raw data beyond the operational window. No retention for speculative future use.</p>
+      </div>
+      <div class="ethics-item">
+        <span class="ei-icon">🗑</span>
+        <div class="ei-title">Secure Destruction Protocol</div>
+        <p>Upon window expiry, all raw data undergoes <strong>complete secure destruction</strong> — cryptographic overwrite, deletion confirmation, and audit-log entry. No shadow copies. No third-party handoffs without explicit documented mandate from the Council of the Night.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- § 06 DATA FORTRESS -->
+  <div class="panel" data-label="§ 06 — Data Sovereignty">
+    <div class="panel-title">The Impenetrable Fortress — Data Sovereignty Doctrine</div>
+    <p style="font-size:14px;color:var(--text-dim);margin-bottom:20px;font-style:italic;">
+      The Order of Nyx does not merely collect data — it <em>guards</em> it. The Council of the Night holds sovereign authority over all data assets. The following principles constitute the foundational architecture of our information security posture.
+    </p>
+    <ul class="fortress-list">
+      <li>
+        <span class="fl-icon">I</span>
+        <span><strong>Sovereignty Principle:</strong> All data generated by Order operations belongs exclusively to the Order of Nyx and the Council of the Night. No external entity — state, corporate, or otherwise — holds claim without explicit ratified agreement.</span>
+      </li>
+      <li>
+        <span class="fl-icon">II</span>
+        <span><strong>Compartmentalisation:</strong> Data is segmented by operational tier and access is granted on strict need-to-know basis. No observer has access to the full corpus. The fortress has many rooms; no one holds all keys.</span>
+      </li>
+      <li>
+        <span class="fl-icon">III</span>
+        <span><strong>Encryption at Rest and in Transit:</strong> All data assets are encrypted at rest and during transmission using current best-practice cryptographic standards. Decryption keys are held under Council custody with dual-authorisation protocols for access.</span>
+      </li>
+      <li>
+        <span class="fl-icon">IV</span>
+        <span><strong>Audit Trail Integrity:</strong> Every data access event, transfer, transformation, and destruction is logged with immutable timestamping. The audit trail is itself encrypted and held separately from the primary data corpus. Transparency to the Council; opacity to adversaries.</span>
+      </li>
+      <li>
+        <span class="fl-icon">V</span>
+        <span><strong>Zero-Trust Internal Architecture:</strong> No node, observer, or system component is trusted by default within the fortress. All access events require active authentication. Lateral trust between nodes is explicitly prohibited. Nyx sees all, trusts provisionally.</span>
+      </li>
+      <li>
+        <span class="fl-icon">VI</span>
+        <span><strong>Adversarial Penetration Assumption:</strong> The fortress is designed on the assumption that it will be targeted. Threat modelling includes state-level adversaries. Data that cannot be safely held is not held. The absence of data is itself a security posture.</span>
+      </li>
+    </ul>
+  </div>
+
+  <div class="rune-divider">✦ ✧ ✦</div>
+
+  <!-- § 07 SCHEDULE -->
+  <div class="panel" data-label="§ 07 — Comms & Iteration">
+    <div class="panel-title">Update Schedule &amp; Council Coordination</div>
+    <div class="schedule-grid">
+      <div class="schedule-item">
+        <strong>Next Semi-Public Update</strong>
+        <p>Scheduled three (3) months from this post's publication date. Findings will be aggregated, anonymised, confidence-scored, and summarised for public consumption under Council of the Night ratification.</p>
+      </div>
+      <div class="schedule-item">
+        <strong>Iteration Awaiting</strong>
+        <p>Signals pending from foundational pillars and external nodes. Future research directions, scope expansion, and methodological refinements contingent on incoming iteration parameters before confirmation by the Council.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-seal">✦ Order of Nyx ✦</div>
+    <div style="color:var(--gold-dim);font-size:13px;letter-spacing:0.2em;font-family:'Share Tech Mono',monospace;margin-top:4px;">COUNCIL OF THE NIGHT</div>
+    <div class="footer-latin">
+      <em>Sub velum noctis, veritas lucet.</em><br>
+      <span style="font-size:12px;opacity:0.6;">Under the veil of night, truth shines.</span>
+    </div>
+    <div class="footer-sub" style="margin-top:20px;">
+      Civic Bot-Spy · Public Archive · Transparency-First Counter-Disinfo Operation
+    </div>
+    <div class="footer-sub" style="margin-top:6px;font-size:10px;color:var(--border-gold);">
+      BEEP-BOOP. 💀👾 &nbsp;·&nbsp; All observations conducted under ethical epistemic mandate &nbsp;·&nbsp; BEEP-BOOP.
+    </div>
+    <div class="footer-close">// END OF PUBLIC LOG ENTRY // CHANNEL CLOSING // NYX WATCHES //</div>
+  </div>
+
+</div>
+</body>
+</html>
